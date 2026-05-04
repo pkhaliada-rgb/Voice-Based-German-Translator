@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+openai-whisper
+pandas
+numpy
+soundfile
+librosa
+ffmpeg-python
